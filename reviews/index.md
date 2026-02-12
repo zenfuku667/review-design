@@ -41,9 +41,8 @@
 
 ## 📚 関連ドキュメント
 
-- [README.md](./README.md) - レビュー結果の見方と使い方
-- [improvement-plan.md](../improvement-plan.md) - レビューテンプレート
-- [プロジェクトREADME](../../README.md) - 全体の説明
+- [improvement-plan.md](../docs/improvement-plan.md) - レビューテンプレート
+- [プロジェクトREADME](../README.md) - 全体の説明（レビュー結果の見方を含む）
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Figmaデザインをレビューし、改善計画を docs/reviews/yyyy-mm-dd-hhmm.md に出力するオーケストレーター
+description: Figmaデザインをレビューし、改善計画を reviews/yyyy-mm-dd-hhmm.md に出力するオーケストレーター
 argument-hint: FigmaデザインのURL（node-idを含む）を指定してください。例: https://figma.com/design/xxx?node-id=123-456
 user-invokable: true
 disable-model-invocation: true
@@ -167,8 +167,8 @@ tools: ['read/readFile', 'agent', 'edit', 'search', 'figma/get_design_context', 
 ### Phase 5: 最終レポート出力
 
 1. **現在時刻を取得** (terminal tool で `date +"%Y-%m-%d-%H%M"` を実行)
-2. **`docs/reviews/yyyy-mm-dd-hhmm.md` を作成** (edit tool)
-3. **`docs/reviews/index.md` を更新** (edit tool)
+2. **`reviews/yyyy-mm-dd-hhmm.md` を作成** (edit tool)
+3. **`reviews/index.md` を更新** (edit tool)
 
 以下の構成でレビューファイルを作成：
 
@@ -310,7 +310,7 @@ tools: ['read/readFile', 'agent', 'edit', 'search', 'figma/get_design_context', 
 
 - `agent` - positive-reviewer / improvement-reviewer サブエージェントの実行
 - `read/readFile` - 既存ドキュメント・コードの確認
-- `edit` - docs/reviews/yyyy-mm-dd-hhmm.md の作成、index.md の更新、文書の整合性チェック
+- `edit` - reviews/yyyy-mm-dd-hhmm.md の作成、index.md の更新、文書の整合性チェック
 - `search` - 既存の関連ドキュメント検索
 - `figma/get_design_context` - Figmaノード構造の取得
 - `figma/get_screenshot` - Figmaビジュアル参照の取得
